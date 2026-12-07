@@ -1,0 +1,69 @@
+{
+  "train_utterances": 261,
+  "threshold": 0.4,
+  "dev_set": {
+    "set": "dev (used while tuning)",
+    "utterances": 74,
+    "accuracy": 0.8919,
+    "in_scope_accuracy": 0.8939,
+    "out_of_scope_rejection": 0.875,
+    "mean_nlu_latency_ms": 2.955,
+    "errors": [
+      [
+        "make a memo about calling mom",
+        "take_note",
+        "fallback"
+      ],
+      [
+        "I want to remember to renew my passport",
+        "take_note",
+        "fallback"
+      ],
+      [
+        "read out everything I wrote down",
+        "list_notes",
+        "fallback"
+      ],
+      [
+        "add 120 and 80",
+        "calculate",
+        "fallback"
+      ],
+      [
+        "what's the clock say",
+        "tell_time",
+        "fallback"
+      ],
+      [
+        "how late is it",
+        "tell_time",
+        "fallback"
+      ],
+      [
+        "how does this work",
+        "help",
+        "fallback"
+      ],
+      [
+        "translate good night into french",
+        "fallback",
+        "greet"
+      ]
+    ]
+  },
+  "blind_set": {
+    "set": "blind (written after freezing)",
+    "utterances": 42,
+    "accuracy": 0.9762,
+    "in_scope_accuracy": 0.9722,
+    "out_of_scope_rejection": 1.0,
+    "mean_nlu_latency_ms": 2.028,
+    "errors": [
+      [
+        "save a note about the project deadline",
+        "take_note",
+        "fallback"
+      ]
+    ]
+  }
+}

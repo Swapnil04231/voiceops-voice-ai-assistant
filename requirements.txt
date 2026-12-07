@@ -1,0 +1,7 @@
+scikit-learn
+numpy
+pytest
+# --- optional, only for real voice input/output (install on your own machine) ---
+# faster-whisper     # speech-to-text (downloads a model on first run)
+# sounddevice        # microphone capture
+# pyttsx3            # offline text-to-speech
